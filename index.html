@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>RPP Mendalam - Coding Python & Deep Learning (Kelas X TKJ)</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Fira+Code:wght@400;600&display=swap');
+
+    :root{
+      --bg:#0a0f1e;
+      --primary:#1e88e5;
+      --secondary:#00acc1;
+      --accent:#ffca28;
+      --text:#e3f2fd;
+      --muted:#90a4ae;
+      --card-bg:#121826;
+      --gradient:linear-gradient(135deg, var(--primary), var(--secondary));
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+    body{font-family:'Poppins',sans-serif;background:radial-gradient(circle at 20% 20%, rgba(30,136,229,0.15), transparent),var(--bg);color:var(--text);}
+
+    header{background:var(--gradient);padding:30px 20px;text-align:center;color:#fff;box-shadow:0 2px 20px rgba(0,0,0,0.3);border-bottom:2px solid rgba(255,255,255,0.1)}
+    header h1{font-size:2rem;margin-bottom:8px;letter-spacing:0.5px;}
+    header p{color:#e0f7fa;font-size:1rem;}
+
+    nav{position:sticky;top:0;background:rgba(18,24,38,0.95);backdrop-filter:blur(6px);display:flex;justify-content:center;gap:20px;padding:10px;border-bottom:1px solid rgba(255,255,255,0.05);z-index:10;}
+    nav a{color:var(--text);text-decoration:none;padding:6px 12px;border-radius:6px;transition:0.3s;font-size:0.9rem;}
+    nav a:hover{background:var(--gradient);color:#fff;}
+
+    main{max-width:1200px;margin:40px auto;padding:0 20px;display:grid;grid-template-columns:2fr 1fr;gap:24px;}
+    section{background:var(--card-bg);padding:20px;border-radius:14px;box-shadow:0 0 15px rgba(0,0,0,0.5);transition:transform 0.3s,box-shadow 0.3s;}
+    section:hover{transform:translateY(-5px);box-shadow:0 0 25px rgba(30,136,229,0.3);}
+    h2{font-size:1.2rem;margin-bottom:10px;color:var(--accent);border-left:4px solid var(--primary);padding-left:10px;}
+    h3{color:var(--secondary);margin-top:10px;}
+    p,li,td{font-size:0.95rem;line-height:1.6;color:var(--text)}
+
+    table{width:100%;border-collapse:collapse;margin-top:10px;}
+    th,td{padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);text-align:left;}
+
+    ul,ol{margin-left:20px;}
+
+    .code-sample{background:#0d1323;padding:12px;border-radius:8px;font-family:'Fira Code',monospace;color:#cfeefc;font-size:0.85rem;overflow:auto;white-space:pre;}
+
+    .sidebar section{background:#0e1628;}
+
+    footer{text-align:center;padding:20px;margin-top:30px;background:#0c1220;border-top:1px solid rgba(255,255,255,0.05);color:var(--muted);font-size:0.9rem;}
+
+    .btn{display:inline-block;margin-top:10px;padding:8px 14px;background:var(--gradient);color:#fff;text-decoration:none;border-radius:6px;transition:0.3s;}
+    .btn:hover{transform:translateY(-2px);box-shadow:0 5px 15px rgba(30,136,229,0.3)}
+
+    @media(max-width:950px){main{grid-template-columns:1fr;}nav{flex-wrap:wrap}}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>RPP Mendalam — Coding Python & Deep Learning</h1>
+    <p>Kelas X TKJ | Tema: Pengantar Deep Learning & Technopreneur AI</p>
+  </header>
+
+  <nav>
+    <a href="#identitas">Identitas</a>
+    <a href="#tujuan">Tujuan</a>
+    <a href="#kegiatan">Kegiatan</a>
+    <a href="#asesmen">Asesmen</a>
+    <a href="#lkpd">LKPD</a>
+  </nav>
+
+  <main>
+    <div>
+      <section id="identitas">
+        <h2>Identitas & Profil Murid</h2>
+        <table>
+          <tr><th>Mata Pelajaran</th><td>Dasar-dasar Teknik Jaringan & Telekomunikasi (fokus Coding Python & Deep Learning)</td></tr>
+          <tr><th>Kelas / Semester</th><td>X / Ganjil</td></tr>
+          <tr><th>Alokasi Waktu</th><td>2 Pertemuan × 6 JP</td></tr>
+        </table>
+        <h3>Profil Murid</h3>
+        <ul>
+          <li>Tertarik coding & eksplorasi AI.</li>
+          <li>Mampu kolaboratif dan berpikir kritis dalam proyek technopreneur.</li>
+        </ul>
+      </section>
+
+      <section id="tujuan">
+        <h2>Tujuan Pembelajaran</h2>
+        <ol>
+          <li>Memahami konsep dasar AI, Machine Learning, dan Deep Learning.</li>
+          <li>Membuat pipeline ML sederhana dengan Python.</li>
+          <li>Membangun ide technopreneur berbasis AI di bidang jaringan.</li>
+          <li>Mengimplementasikan etika & keamanan data.</li>
+        </ol>
+      </section>
+
+      <section id="kegiatan">
+        <h2>Pengalaman Belajar</h2>
+        <h3>Pertemuan 1</h3>
+        <ul>
+          <li>Pengenalan AI & DL (diskusi interaktif + video inspiratif).</li>
+          <li>Demo coding Python: perceptron sederhana.</li>
+          <li>Latihan preprocessing dataset.</li>
+        </ul>
+        <h3>Pertemuan 2</h3>
+        <ul>
+          <li>Praktik notebook ML sederhana (PyTorch / TensorFlow).</li>
+          <li>Analisis hasil & diskusi ide produk AI technopreneur.</li>
+        </ul>
+      </section>
+
+      <section id="asesmen">
+        <h2>Asesmen</h2>
+        <ul>
+          <li><b>Awal:</b> Pre-test literasi Python & ML.</li>
+          <li><b>Proses:</b> Penilaian notebook & kolaborasi.</li>
+          <li><b>Akhir:</b> Presentasi ide technopreneur + laporan mini-proyek.</li>
+        </ul>
+      </section>
+
+      <section id="lkpd">
+        <h2>LKPD</h2>
+        <div class="code-sample"># Contoh latihan Python: MLP sederhana
+import torch
+import torch.nn as nn
+
+class SimpleNN(nn.Module):
+    def __init__(self):
+        super().__init__()
+        self.fc = nn.Sequential(
+            nn.Linear(4,8), nn.ReLU(), nn.Linear(8,2)
+        )
+    def forward(self,x):
+        return self.fc(x)
+
+print(SimpleNN())</div>
+        <a href="#" class="btn">Unduh LKPD Lengkap</a>
+      </section>
+
+      <section>
+        <h2>Remedial & Pengayaan</h2>
+        <p><b>Remedial:</b> Sesi tambahan tentang konsep neuron dan latihan coding Python dasar.</p>
+        <p><b>Pengayaan:</b> Eksperimen dengan dataset baru & fine-tuning model.</p>
+      </section>
+    </div>
+
+    <aside class="sidebar">
+      <section>
+        <h2>Tools & Software</h2>
+        <ul>
+          <li>Python 3.9+</li>
+          <li>Google Colab / Jupyter</li>
+          <li>PyTorch / TensorFlow</li>
+          <li>scikit-learn, pandas</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Rubrik Penilaian</h2>
+        <ul>
+          <li>Kode benar & berfungsi (30%)</li>
+          <li>Kreativitas ide (25%)</li>
+          <li>Presentasi & dokumentasi (25%)</li>
+          <li>Kerjasama tim (20%)</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Sumber Belajar</h2>
+        <ul>
+          <li>Google Colab Tutorials</li>
+          <li>PyTorch / TensorFlow Docs</li>
+          <li>Kaggle Datasets</li>
+        </ul>
+      </section>
+    </aside>
+  </main>
+
+  <footer>
+    &copy; 2025 | RPP Coding Python Deep Learning - Kelas X TKJ. Dirancang dengan gaya modern dan edukatif.
+  </footer>
+</body>
+</html>
